@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header {
+  background: pink;
+  padding: 20px;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.product {
+  background: white;
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+a {
+  background: green;
+  color: white;
+  padding: 8px;
+  display: inline-block;
+  border-radius: 5px;
+  text-decoration: none;
+}
